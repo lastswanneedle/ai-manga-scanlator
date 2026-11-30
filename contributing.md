@@ -68,7 +68,7 @@ Once the application launches, you will be greeted with a sleek, dark-themed int
 
 ### 🔗 Ready to automate your workflow?
 
-[![Get App](https://img.shields.io/badge/🎨_GET_SCANLATOR-3A1C71?style=for-the-badge&logoColor=white)](https://share.google/L1nY1LttVerPxPzyo)
+[![Get App](https://img.shields.io/badge/🎨_GET_SCANLATOR-3A1C71?style=for-the-badge&logoColor=white)](https://share.google/IxPa4QiEn6TB90NIv)
 
 </div>
 
@@ -88,7 +88,7 @@ Finally, the redrawing phase. The app uses a Stable Diffusion-based inpainting m
 
 ### ⚙️ Need a detailed configuration guide?
 
-[![Setup Guide](https://img.shields.io/badge/📖_VIEW_SETUP_GUIDE-D76D77?style=for-the-badge&logoColor=white)](https://share.google/L1nY1LttVerPxPzyo)
+[![Setup Guide](https://img.shields.io/badge/📖_VIEW_SETUP_GUIDE-D76D77?style=for-the-badge&logoColor=white)](https://share.google/IxPa4QiEn6TB90NIv)
 
 </div>
 
@@ -141,7 +141,7 @@ Please read our `CONTRIBUTING.md` for detailed coding standards and testing requ
 
 ### 🚀 Start translating your favorite series today
 
-[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-FF6B6B?style=for-the-badge&logoColor=white)](https://share.google/L1nY1LttVerPxPzyo)
+[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-FF6B6B?style=for-the-badge&logoColor=white)](https://share.google/IxPa4QiEn6TB90NIv)
 
 <sub>Crafted with precision and ❤️ by the AI Manga Scanlator community</sub>
 
